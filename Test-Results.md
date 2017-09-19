@@ -19,11 +19,11 @@
 
 |![][img1]|![][img2]|
 |---|---|
-|resolution 0.05|resolution 0.04|
+|resolution=0.05|resolution=0.04|
 |![][img3]|![][img4]|
-|resolution 0.03|resolution 0.02|
+|resolution=0.03|resolution=0.02|
 |![][img5]|![][img6]|
-|resolution 0.01|resolution 0.005|
+|resolution=0.01|resolution=0.005|
 
 [img1]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.05.png
 [img2]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.04.png
