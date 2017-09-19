@@ -1,11 +1,21 @@
 ## Octomap construction time
 
+1. The following table shows the time for constructing the Octomap in different resolutions.
 
 | Octomap             |        |        |         |         |         |         |
 | --------------------|--------|--------|---------|---------|---------|---------|
 | Resolution (m)      | 0.05   | 0.04   | 0.03    | 0.02    | 0.01    | 0.005   |
 | Time (s)            | 8.4195 | 9.6210 | 13.6482 | 20.0672 | 33.2846 | 67.9011 |
 | Octree size (nodes) | 1522   | 2356   | 4153    | 9339    | 41661   | 218654  |
+
+
+2. The input point cloud:
+
+![][pc]
+
+[pc]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/input_point_cloud.png
+
+3. The following images show the resulted Octomap in rviz:
 
 |![][img1]|![][img2]|
 |---|---|
