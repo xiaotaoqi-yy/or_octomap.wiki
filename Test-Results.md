@@ -1,4 +1,4 @@
-## Octomap construction time
+## Octomap construction time estimation
 
 1. The following table shows the time for constructing the Octomap in different resolutions.
 
@@ -8,6 +8,9 @@
 | Time (s)            | 8.4195 | 9.6210 | 13.6482 | 20.0672 | 33.2846 | 67.9011 |
 | Octree size (nodes) | 1522   | 2356   | 4153    | 9339    | 41661   | 218654  |
 
+```
+The point cloud is got by Ensenso camera, the resolution is 1024×1280
+```
 
 2. The input point cloud:
 
