@@ -16,7 +16,7 @@ The point cloud is got by Ensenso camera, the resolution is 1024×1280
 
 ![][pc]
 
-[pc]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/input_point_cloud.png
+[pc]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/point_cloud_scale_1.0/input_point_cloud.png
 
 3. The following images show the resulted Octomap in rviz:
 
@@ -28,9 +28,9 @@ The point cloud is got by Ensenso camera, the resolution is 1024×1280
 |![][img5]|![][img6]|
 |resolution=0.01|resolution=0.005|
 
-[img1]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.05.png
-[img2]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.04.png
-[img3]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.03.png
-[img4]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.02.png
-[img5]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.01.png
-[img6]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/octomap_resolution_0.005.png
+[img1]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/point_cloud_scale_1.0/octomap_resolution_0.05.png
+[img2]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/point_cloud_scale_1.0/octomap_resolution_0.04.png
+[img3]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/point_cloud_scale_1.0/octomap_resolution_0.03.png
+[img4]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/point_cloud_scale_1.0/octomap_resolution_0.02.png
+[img5]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/point_cloud_scale_1.0/octomap_resolution_0.01.png
+[img6]:https://github.com/xiaotaoqi-yy/or_octomap/blob/master/tests/images/point_cloud_scale_1.0/octomap_resolution_0.005.png
